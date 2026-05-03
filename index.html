@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PGZH8HT');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  
+  <title>Montu Songara | MERN Stack Developer</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126939217-2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'UA-126939217-2');
+  </script>
+
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Montu Songara | MERN Stack Developer" />
+  <meta property="og:description" content="MERN Stack Developer" />
+  <meta property="og:url" content="https://montusongara.github.io/" />
+  <meta property="og:site_name" content="Montu Songara | MERN Stack Developer" />
+  <meta property="article:publisher" content="https://montusongara.github.io/" />
+  <meta property="og:image" content="https://montusongara.github.io/examples/preview.JPG" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@montusongara" />
+  <meta name="twitter:title" content="MERN Stack Developer | Full Stack Enthusiast" />
+  <meta name="twitter:description" content="MERN Stack Developer" />
+  <meta name="twitter:url" content="https://twitter.com/montusongara" />
+  <meta name="author" content="Montu Songara" />
+  <meta name="description" content="MERN Stack Developer with a passion for building full-stack web applications." />
+  <link rel="apple-touch-icon" sizes="57x57" href="/assets/img/favicon/apple-icon-57x57.png" />
+  <link rel="apple-touch-icon" sizes="60x60" href="/assets/img/favicon/apple-icon-60x60.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="/assets/img/favicon/apple-icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="/assets/img/favicon/apple-icon-76x76.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="/assets/img/favicon/apple-icon-114x114.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="/assets/img/favicon/apple-icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/assets/img/favicon/apple-icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/assets/img/favicon/apple-icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-icon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/android-icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="/assets/img/favicon/manifest.json" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-TileImage" content="/assets/img/favicon/ms-icon-144x144.png" />
+  <meta name="theme-color" content="#008073" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84" />
+
+  <style>
+    /* ====== Modern Portfolio Design ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f4f8;
+      color: #1e293b;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ====== Sidebar (Desktop) ====== */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 220px;
+      background: linear-gradient(145deg, #004d40, #008073);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+      z-index: 1000;
+      transition: transform 0.3s ease;
+    }
+
+    .sidebar .logo {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .sidebar .profile-pic {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 4px solid rgba(255,255,255,0.3);
+      object-fit: cover;
+      margin-bottom: 0.5rem;
+    }
+
+    .sidebar .name {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .sidebar .title {
+      font-size: 0.8rem;
+      opacity: 0.8;
+      margin-top: 0.2rem;
+    }
+
+    .nav-links {
+      width: 100%;
+      list-style: none;
+      margin-top: 1.5rem;
+    }
+
+    .nav-links li {
+      margin: 1.2rem 0;
+      text-align: left;
+    }
+
+    .nav-links a {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: rgba(255,255,255,0.85);
+      font-size: 1rem;
+      padding: 0.5rem 0.8rem;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      transform: translateX(5px);
+    }
+
+    /* ====== Mobile Header ====== */
+    .mobile-header {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(135deg, #004d40, #008073);
+      padding: 0.8rem 1.5rem;
+      z-index: 999;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-header .brand {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: white;
+    }
+
+    .hamburger {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* ====== Main Content ====== */
+    .main-content {
+      margin-left: 220px;
+      transition: margin-left 0.3s;
+    }
+
+    /* ====== Section Styling ====== */
+    section {
+      padding: 5rem 3rem;
+      min-height: 100vh;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #004d40;
+      margin-bottom: 2.5rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: #008073;
+      border-radius: 2px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    /* ====== Hero Section ====== */
+    #intro {
+      background: linear-gradient(135deg, #004d40 0%, #008073 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #intro::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 30px 30px;
+      animation: moveBg 20s linear infinite;
+    }
+
+    @keyframes moveBg {
+      0% { transform: translate(0,0); }
+      100% { transform: translate(30px,30px); }
+    }
+
+    #intro .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    #intro h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    #intro .typed-text {
+      font-weight: 300;
+      font-size: 1.5rem;
+      color: #a7ffeb;
+      height: 2rem;
+    }
+
+    .buttons {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      font-weight: 600;
+      border: 2px solid white;
+      background: white;
+      color: #004d40;
+      transition: all 0.3s;
+    }
+
+    .btn.outline {
+      background: transparent;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    /* ====== About Section ====== */
+    #about {
+      background: white;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .about-image img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.5rem;
+    }
+
+    .skill-tag {
+      background: #e0f2f1;
+      color: #004d40;
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* ====== Projects Section ====== */
+    #projects {
+      background: #f8fafc;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project-info {
+      padding: 1.2rem;
+    }
+
+    .project-info h3 {
+      font-size: 1.3rem;
+      color: #004d40;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-info p {
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    .tech-used {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.8rem;
+    }
+
+    .tech-used span {
+      background: #e0f2f1;
+      color: #00695c;
+      padding: 0.2rem 0.6rem;
+      border-radius: 12px;
+      font-size: 0.8rem;
+    }
+
+    .card-details {
+      padding: 0 1.2rem 1.2rem;
+      color: #334155;
+      font-size: 0.9rem;
+    }
+
+    /* ====== Skills Section ====== */
+    #skills {
+      background: white;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .skill-badge {
+      background: #f0fdfa;
+      padding: 1.5rem;
+      border-radius: 16px;
+      text-align: center;
+      width: 130px;
+      transition: transform 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    }
+
+    .skill-badge:hover {
+      transform: scale(1.05);
+    }
+
+    .skill-badge i, .skill-badge img {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: #008073;
+    }
+
+    .skill-badge span {
+      display: block;
+      font-weight: 600;
+      color: #004d40;
+    }
+
+    /* ====== Education Section ====== */
+    #education {
+      background: #f8fafc;
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .edu-card {
+      background: white;
+      border-left: 5px solid #008073;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .edu-card h3 {
+      color: #004d40;
+    }
+
+    /* ====== Contact Section ====== */
+    #contact {
+      background: white;
+      text-align: center;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .contact-link {
+      background: #e0f2f1;
+      padding: 1rem 2rem;
+      border-radius: 30px;
+      font-weight: 600;
+      color: #004d40;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: 0.3s;
+    }
+
+    .contact-link:hover {
+      background: #008073;
+      color: white;
+    }
+
+    /* ====== Responsive ====== */
+    @media (max-width: 768px) {
+      .sidebar {
+        transform: translateX(-100%);
+        width: 250px;
+      }
+
+      .sidebar.active {
+        transform: translateX(0);
+      }
+
+      .mobile-header {
+        display: flex;
+      }
+
+      .main-content {
+        margin-left: 0;
+      }
+
+      section {
+        padding: 4rem 1.5rem;
+      }
+
+      #intro h2 {
+        font-size: 2.2rem;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .about-image {
+        justify-self: center;
+      }
+    }
+
+    /* Active state for nav (using Intersection Observer) */
+    .nav-links a.active-link {
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* Fade animation */
+    .fade-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGZH8HT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Desktop Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">
+      <img src="https://ui-avatars.com/api/?name=Montu+Songara&size=128&background=004d40&color=fff" alt="Montu Songara" class="profile-pic">
+      <div class="name">Montu Songara</div>
+      <div class="title">MERN Stack Developer</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#intro" class="active-link"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+      <li><a href="#projects"><i class="fas fa-code"></i> Projects</a></li>
+      <li><a href="#skills"><i class="fas fa-cogs"></i> Skills</a></li>
+      <li><a href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+      <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+  </aside>
+
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <span class="brand">Montu Songara</span>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content" id="main-content">
+    <!-- Hero -->
+    <section id="intro" class="fade-section">
+      <div class="hero-content">
+        <h2>Hi, I'm <span style="color:#a7ffeb;">Montu Songara</span></h2>
+        <div class="typed-text">
+          <span class="typing"></span>
+        </div>
+        <p style="margin-top: 1rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+          Self-driven, quick starter, passionate MERN stack developer with a curious mind who enjoys solving complex real‑world problems.
+        </p>
+        <div class="buttons">
+          <a href="#about" class="btn">Read More</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="https://ui-avatars.com/api/?name=Montu+Songara&size=300&background=004d40&color=fff" alt="Montu Songara">
+          </div>
+          <div>
+            <p style="font-size: 1.1rem; margin-bottom: 1rem;">
+              I am an innovative software developer with strong experience in both frontend and backend technologies. I specialize in the MERN stack and have successfully built and deployed projects like Survey Snap and Lecture Management System. I love turning ideas into fully functional, user‑friendly web applications.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Redux.js</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">JWT</span>
+              <span class="skill-tag">REST APIs</span>
+            </div>
+            <p style="margin-top: 1.5rem;">
+              Looking for an opportunity to work in a challenging full‑stack role where I can contribute to impactful products while continuing to learn and grow.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="fade-section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <!-- Survey Snap -->
+          <div class="project-card">
+            <img src="C:/Users/01/Desktop/react/personal pothfoliyo/img/project-ml-1.jpg" alt="Survey Snap">
+            <div class="project-info">
+              <h3>Survey Snap</h3>
+              <p>A full‑stack survey platform built with the MERN stack.</p>
+              <div class="tech-used">
+                <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <ul style="margin-left: 1.2rem;">
+                <li>User‑friendly survey designer and distributor</li>
+                <li>Integrated analytics dashboard</li>
+                <li>Responsive UI with Bootstrap and React</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Lecture Management -->
+          <div class="project-card">
+            <img src="C:/Users/01/Desktop/react/personal pothfoliyo/img/project-blog-logo.jpg" alt="Lecture Management">
+            <div class="project-info">
+              <h3>Lecture Management System</h3>
+              <p>A dynamic course and lecture management system.</p>
+              <div class="tech-used">
+                <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <ul style="margin-left: 1.2rem;">
+                <li>Role‑based authentication (Admin/Student)</li>
+                <li>Manage courses, lectures, and attendance</li>
+                <li>Responsive design with Bootstrap and React</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Myntra Clone -->
+          <div class="project-card">
+            <img src="C:/Users/01/Desktop/react/personal pothfoliyo/img/Myntra Clone.jpg" alt="Myntra Clone">
+            <div class="project-info">
+              <h3>Myntra Clone</h3>
+              <p>An e‑commerce front‑end clone of Myntra.</p>
+              <div class="tech-used">
+                <span>React.js</span><span>Redux.js</span><span>JavaScript</span><span>Bootstrap</span>
+              </div>
+            </div>
+            <div class="card-details">
+              <ul style="margin-left: 1.2rem;">
+                <li>Replicated core UI and state management</li>
+                <li>Dynamic product listing and cart features</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="fade-section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-badge"><i class="fab fa-html5"></i><span>HTML5</span></div>
+          <div class="skill-badge"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+          <div class="skill-badge"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+          <div class="skill-badge"><i class="fab fa-python"></i><span>Python</span></div>
+          <div class="skill-badge"><i class="fab fa-react"></i><span>React</span></div>
+          <div class="skill-badge"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+          
+     
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="fade-section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-grid">
+          <div class="edu-card">
+            <h3>Parul University</h3>
+            <p style="font-weight:600;">B.Tech in Computer Science & Engineering</p>
+            <p>Vadodara, Gujarat | CGPA: 6.85/10 (Current)</p>
+          </div>
+          <div class="edu-card">
+            <h3>Higher Secondary (HSC)</h3>
+            <p style="font-weight:600;">Shree Swaminarayan Gurukul</p>
+            <p>Percentage: 72%</p>
+          </div>
+          <div class="edu-card">
+            <h3>Secondary (SSC)</h3>
+            <p style="font-weight:600;">Gyanmandir Vidhyapith</p>
+            <p>Percentage: 58%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="fade-section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-links">
+          <a href="tel:+917698482084" class="contact-link"><i class="fas fa-phone"></i> +91 7698482084</a>
+          <a href="mailto:montussongara@gmail.com" class="contact-link"><i class="fas fa-envelope"></i> montussongara@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Typed.js -->
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script>
+    // Typed text effect
+    if (typeof Typed !== 'undefined') {
+      var typed = new Typed('.typing', {
+        strings: ["MERN Stack Developer", "Full Stack Developer", "Problem Solver"],
+        loop: true,
+        typeSpeed: 80,
+        backSpeed: 40
+      });
+    }
+
+    // Mobile menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const sidebar = document.getElementById('sidebar');
+    hamburger.addEventListener('click', () => {
+      sidebar.classList.toggle('active');
+    });
+
+    // Close sidebar when a link is clicked (mobile)
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 768) {
+          sidebar.classList.remove('active');
+        }
+      });
+    });
+
+    // Active link highlighting with Intersection Observer
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.5
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => {
+            link.classList.remove('active-link');
+            if (link.getAttribute('href') === '#' + id) {
+              link.classList.add('active-link');
+            }
+          });
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => observer.observe(section));
+
+    // Fade-in animation on scroll
+    const fadeSections = document.querySelectorAll('.fade-section');
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    fadeSections.forEach(el => fadeObserver.observe(el));
+  </script>
+</body>
+</html>
